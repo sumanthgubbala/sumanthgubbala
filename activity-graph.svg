@@ -27,7 +27,7 @@
 
   <rect class="bg" width="800" height="300" rx="10"/>
   <text x="30" y="35" class="title">sumanthgubbala's Contribution Activity</text>
-  <text x="30" y="54" class="subtitle">Last 8 weeks · 70 contributions in the past year</text>
+  <text x="30" y="54" class="subtitle">Last 8 weeks · 69 contributions in the past year</text>
   <line class="axis" x1="60" y1="260" x2="760" y2="260"/>
 
   <path class="area" fill="url(#areaFill)" d="M60,40 C108.5,40 108.5,260 157,260 C205.5,260 205.5,205 254,205 C302.5,205 302.5,150 351,150 C399.5,150 399.5,260 448,260 C496.5,260 496.5,260 545,260 C593.5,260 593.5,260 642,260 C690.5,260 690.5,260 739,260 L739,260 L60,260 Z"/>
